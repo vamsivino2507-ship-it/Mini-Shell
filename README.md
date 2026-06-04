@@ -287,7 +287,4 @@ minishell$ exit
 ## Author
 
 **Name :** Vamsi D
-
-**Domain :** Linux Systems Programming
-
 ---
